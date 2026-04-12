@@ -34,6 +34,7 @@ set clipboard=unnamedplus
 set hlsearch
 set ignorecase
 set incsearch
+set nohlsearch
 
 "Wrapping, scrolling
 set display+=lastline
@@ -48,4 +49,5 @@ set nobackup
 
 "Status line
 set laststatus=2
-set statusline+=%F
+set statusline+=%F\    
+set statusline+=%{wordcount().words}\ words
