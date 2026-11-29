@@ -44,6 +44,6 @@ shopt -s checkwinsize
 LS_COLORS='di=01;94:';
 export LS_COLORS
 
-#Run neofetch
-neofetch --disable Theme Icons
+#Run fastfetch
+fastfetch
 

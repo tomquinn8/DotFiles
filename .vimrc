@@ -1,13 +1,3 @@
-"Vundle
-filetype off
-set rtp+=~/.vim/bundle/Vundle.vim
-call vundle#begin()
-Plugin 'VundleVim/Vundle.vim'
-Plugin 'ervandew/supertab'
-call vundle#end()
-filetype plugin on
-"End Vundle
-
 "Syntax highlighting
 syntax on
 
