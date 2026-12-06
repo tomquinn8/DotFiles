@@ -11,7 +11,6 @@ alias mv='mv -i'
 alias rm='rm -i'
 alias ls='ls -lh --color=auto'
 alias vi='vim '
-alias xclip='xclip -selection c '
 test -f /usr/bin/bat && alias cat=bat #If bat is installed, alias cat to it
 
 #Path
