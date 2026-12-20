@@ -17,6 +17,13 @@ set number relativenumber
 set signcolumn=yes               " stop text shifting when signs appear
 set showmode
 set list listchars=tab:→\ ,trail:·,nbsp:␣
+" Hide the trailing-space dot while typing (it flickers after every space),
+" show it again on leaving insert mode
+augroup TrailInInsert
+  autocmd!
+  autocmd InsertEnter * setlocal listchars-=trail:·
+  autocmd InsertLeave * setlocal listchars+=trail:·
+augroup END
 
 " Bar cursor in insert mode, underline in replace, block in normal
 let &t_SI = "\e[6 q"
